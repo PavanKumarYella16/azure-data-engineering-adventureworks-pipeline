@@ -1,0 +1,1 @@
+{"name":"Daily_Incremental_GitHub_To_Bronze","type":"ScheduleTrigger","runtimeState":"Started","pipeline":"Incremental_GitHub_To_Bronze","recurrence":{"frequency":"Day","interval":1,"timeZone":"W. Europe Standard Time","schedule":{"hours":[6],"minutes":[0]}}}
