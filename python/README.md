@@ -11,3 +11,6 @@ The Python version:
 Local secrets belong in `.env`, which must never be committed. See `.env.example` for variable names only.
 
 The production-style scheduled implementation in this project is Azure Data Factory.
+
+Current (2026-12-25): ADF Incremental_GitHub_To_Bronze uses bronze/manifest/manifest.json to skip unchanged files; Databricks notebook in ../databricks/.
+
