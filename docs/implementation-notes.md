@@ -538,3 +538,5 @@ Audit only; nothing deleted, changed, or run.
 - Key Vault: one enabled secret `github-auth-header-v2`, no keys/certificates.
 - December 2026 Cost Analysis: actual €0.11, forecast €0.21, budget none. By service: Data Factory €0.10, Storage <€0.01, Key Vault <€0.01, Bandwidth €0.00, SQL Database €0.00. Older December resource groups in cost history no longer exist in All resources.
 - Unwanted active candidate: none. Optional improvement: create a cost budget/alert.
+> Documentation v3.0 (25 Dec 2026): Current state is in docs/current-state.md. Main resource group ADW_Project; only Incremental_GitHub_To_Bronze with daily trigger; Databricks ADW_Project_Databricks inside ADW_Project; old Databricks RG deleted; DatsSet_List_Checking deleted; silver pending; original RG pending deletion after trigger check. Below is historical.
+
