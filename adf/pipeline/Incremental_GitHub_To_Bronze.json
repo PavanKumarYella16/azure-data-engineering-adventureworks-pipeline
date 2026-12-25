@@ -1,0 +1,12 @@
+{
+  "name": "Incremental_GitHub_To_Bronze",
+  "properties": {
+    "activities": [
+      {"name": "LookUpGitActivity", "type": "Lookup", "dataset": "DS_GitHub_Repo_Contents"},
+      {"name": "Filter_CSV_Files", "type": "Filter"},
+      {"name": "ForEachGitActivity", "type": "ForEach", "activities": ["Check_File_Exists", "Validation_File_Exists", "Copy_GitHub_To_Bronze"]},
+      {"name": "Update_Manifest_File", "type": "Copy", "dataset": "Bronze_Manifest_Dataset"}
+    ],
+    "annotations": ["sanitized export 2026-12-25", "ADW_Project"]
+  }
+}
