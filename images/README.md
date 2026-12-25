@@ -1,4 +1,7 @@
-# Screenshots
-Screenshots in this folder are historical portfolio evidence from earlier setup. Current architecture/status: see ../README.md and ../docs/current-state.md (ADW_Project, Incremental pipeline, Databricks inside ADW_Project).
+# Images
 
+Latest:
+- 2026-12-26-adf-pipeline.svg — current ADF Incremental_GitHub_To_Bronze canvas + trigger Started
+- 2026-12-25-architecture.svg — current architecture
 
+Older PNG screenshots are historical. Current status: ../README.md and ../docs/current-state.md.
