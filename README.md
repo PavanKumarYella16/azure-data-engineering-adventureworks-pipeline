@@ -113,3 +113,14 @@ The pipeline currently copies every CSV file on every run. It handles new and up
 ## Skills demonstrated
 
 Azure Data Factory, ADLS Gen2, parameterized datasets, linked services, pipeline orchestration, scheduling, GitHub API, secure credential management, bronze-layer ingestion, SQL, and Python.
+
+## Current state (December 2026)
+
+- Main resource group: `ADW_Project` (France Central) for cost management.
+- Data Factory `ADW-Project-Data-Factory`: only pipeline `Incremental_GitHub_To_Bronze` (incremental ingestion with manifest, unchanged files skipped); daily trigger `Daily_Incremental_GitHub_To_Bronze` at 06:00 Europe/Berlin, Started.
+- Storage `adwproject` ADLS Gen2: `bronze` (Adventure_Data + manifest) and `silver` containers; soft delete 7 days. Blob versioning is not available with hierarchical namespace.
+- Key Vault `ADW-Project-Key-Vault`: GitHub token stored as secret; soft delete enabled, purge protection disabled.
+- Databricks `ADW_Project_Databricks` inside `ADW_Project` with Access Connector `ADW_Databricks_Connector_Project`; Unity Catalog external locations `bronze_location` and `silver_location` tested successfully; notebook `databricks/ADW_Data_Silver_Layer.ipynb` in this repo. Silver cleaning is not yet completed — silver layer is empty.
+- Version control: ADF and Databricks connected to Azure DevOps Git (`main` / `adf_publish` for ADF publish); sanitized IaC in `infra/main.bicep` with rollout/rollback in `infra/README.md`.
+- Monitoring/cost guardrails: pipeline success/failure alerts and action groups, monthly budget alert (80%/100%), daily cost summary email. Student credits are monitored in Azure Education hub.
+- Original resource group is pending deletion after the next daily trigger check.
